@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofia Cicolani | Making Clothes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <h1>SOFIA CICOLANI</h1>
+
+        <button
+            class="menu-button"
+            id="menuButton"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="menu"
+            type="button">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <nav class="menu" id="menu" hidden>
+
+            <a href="https://www.instagram.com/sofiacicolani/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <svg viewBox="0 0 24 24"
+                     class="instagram-icon"
+                     aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18"
+                          rx="5" fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.7"/>
+                    <circle cx="12" cy="12" r="4"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7"/>
+                    <circle cx="17.5" cy="6.8" r="1.2"
+                            fill="currentColor"/>
+                </svg>
+            </a>
+
+            <a href="mailto:sofiacicolani@gmail.com">
+                Email
+            </a>
+
+            <a href="documents/portfolio.pdf" target="_blank">
+                Portfolio
+            </a>
+
+            <a href="documents/cv.pdf" target="_blank">
+                Curriculum Vitae
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- INTRODUCTION -->
+
+    <main>
+
+        <section class="intro">
+
+            <h2>Making Clothes</h2>
+
+            <p>
+                My work starts with structure, volume and construction.
+                I'm interested in garments with a strong physical presence
+                and in how those ideas can adapt to different contexts
+                and requirements.
+
+                I like working with a clear direction, without repeating
+                the same solution every time.
+
+                This is how I work, not a fixed formula.
+            </p>
+
+        </section>
+
+
+        <!-- AUTOMATIC IMAGE GALLERY -->
+
+        <section class="gallery">
+
+            <div class="gallery-heading">
+                <h2>Selected Works</h2>
+            </div>
+
+            <div class="gallery-window">
+
+                <div class="gallery-track" id="galleryTrack">
+
+                    <div class="gallery-group">
+
+                        <img src="images/Foto 1 .jpeg" alt="Fashion project 1">
+                        <img src="images/Foto 2 .jpeg" alt="Fashion project 2">
+                        <img src="images/Foto 3 .jpeg" alt="Fashion project 3">
+                        <img src="images/Foto 4 .jpeg" alt="Fashion project 4">
+                        <img src="images/Foto 5 .jpeg" alt="Fashion project 5">
+                        <img src="images/Foto 6 .jpeg" alt="Fashion project 6">
+                        <img src="images/Foto 7 .jpeg" alt="Fashion project 7">
+                        <img src="images/Foto 8 .jpeg" alt="Fashion project 8">
+                        <img src="images/Foto 9 .jpeg" alt="Fashion project 9">
+                        <img src="images/Foto 10 .jpeg" alt="Fashion project 10">
+                        <img src="images/Foto 11 .jpeg" alt="Fashion project 11">
+                        <img src="images/Foto 12 .jpeg" alt="Fashion project 12">
+                        <img src="images/Foto 13 .jpeg" alt="Fashion project 13">
+                        <img src="images/Foto 14 .jpeg" alt="Fashion project 14">
+                        <img src="images/Foto 15 .jpeg" alt="Fashion project 15">
+                        <img src="images/Foto 16 .jpeg" alt="Fashion project 16">
+                        <img src="images/Foto 17 .jpeg" alt="Fashion project 17">
+                        <img src="images/Foto 18 .jpeg" alt="Fashion project 18">
+                        <img src="images/Foto 19 .jpeg" alt="Fashion project 19">
+                        <img src="images/Foto 20 .jpeg" alt="Fashion project 20">
+                        <img src="images/Foto 21 .jpeg" alt="Fashion project 21">
+                        <img src="images/Foto 22 .jpeg" alt="Fashion project 22">
+                        <img src="images/Foto 23 .jpeg" alt="Fashion project 23">
+                        <img src="images/Foto 24 .jpeg" alt="Fashion project 24">
+                        <img src="images/Foto 25 .jpeg" alt="Fashion project 25">
+                        <img src="images/Foto 26 .jpeg" alt="Fashion project 26">
+                        <img src="images/Foto 27 .jpeg" alt="Fashion project 27">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+<!-- FOOTER / THEME SELECTOR -->
+
+<footer class="site-footer">
+
+    <p class="theme-label">THEME PREFERENCE</p>
+
+    <div class="footer-bottom">
+
+        <p class="copyright">© 2026 Sofia Cicolani</p>
+
+        <div class="theme-buttons">
+
+            <button
+                class="theme-button"
+                id="defaultTheme"
+                type="button"
+                aria-pressed="true">
+                Default
+            </button>
+
+            <button
+                class="theme-button"
+                id="darkTheme"
+                type="button"
+                aria-pressed="false">
+                Dark Mood
+            </button>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+    <!-- INTERACTIONS -->
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">×</button>
+
+        <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous image">‹</button>
+
+        <img class="lightbox-image" id="lightboxImage" src="" alt="">
+
+        <button class="lightbox-arrow lightbox-next" id="lightboxNext" type="button" aria-label="Next image">›</button>
+    </div>
+    <script>
+
+        // HAMBURGER MENU
+
+        const menuButton = document.getElementById("menuButton");
+        const menu = document.getElementById("menu");
+
+        menuButton.addEventListener("click", function() {
+
+            const isOpen = !menu.hidden;
+
+            menu.hidden = isOpen;
+
+            menuButton.setAttribute(
+                "aria-expanded",
+                String(!isOpen)
+            );
+
+        });
+
+        document.addEventListener("click", function(event) {
+
+            if (
+                !menu.contains(event.target) &&
+                !menuButton.contains(event.target)
+            ) {
+
+                menu.hidden = true;
+
+                menuButton.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+
+            }
+
+        });
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+
+                menu.hidden = true;
+
+                menuButton.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+
+            }
+
+        });
+
+
+// LIGHTBOX INTERACTIONS
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxClose = document.getElementById("lightboxClose");
+const lightboxPrev = document.getElementById("lightboxPrev");
+const lightboxNext = document.getElementById("lightboxNext");
+
+let currentImageIndex = 0;
+let galleryImages = [];
+
+function openLightbox(index) {
+    galleryImages = Array.from(
+        document.querySelectorAll(".gallery-group:first-child img")
+    );
+
+    currentImageIndex = index;
+    showLightboxImage();
+
+    lightbox.classList.add("active");
+    lightbox.setAttribute("aria-hidden", "false");
+    document.body.classList.add("lightbox-open");
+}
+
+function showLightboxImage() {
+    const image = galleryImages[currentImageIndex];
+    lightboxImage.src = image.src;
+    lightboxImage.alt = image.alt;
+}
+
+function closeLightbox() {
+    lightbox.classList.remove("active");
+    lightbox.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("lightbox-open");
+}
+
+function showPreviousImage() {
+    currentImageIndex =
+        (currentImageIndex - 1 + galleryImages.length) % galleryImages.length;
+    showLightboxImage();
+}
+
+function showNextImage() {
+    currentImageIndex =
+        (currentImageIndex + 1) % galleryImages.length;
+    showLightboxImage();
+}
+
+document.getElementById("galleryTrack").addEventListener("click", function(event) {
+    const clickedImage = event.target.closest("img");
+    if (!clickedImage) return;
+
+    const originalImages = Array.from(
+        document.querySelectorAll(".gallery-group:first-child img")
+    );
+
+    const index = originalImages.findIndex(
+        image => image.src === clickedImage.src
+    );
+
+    if (index !== -1) openLightbox(index);
+});
+
+lightboxClose.addEventListener("click", closeLightbox);
+lightboxPrev.addEventListener("click", showPreviousImage);
+lightboxNext.addEventListener("click", showNextImage);
+
+lightbox.addEventListener("click", function(event) {
+    if (event.target === lightbox) closeLightbox();
+});
+
+document.addEventListener("keydown", function(event) {
+    if (!lightbox.classList.contains("active")) return;
+
+    if (event.key === "Escape") closeLightbox();
+    if (event.key === "ArrowLeft") showPreviousImage();
+    if (event.key === "ArrowRight") showNextImage();
+});
+
+        // DUPLICATE GALLERY FOR CONTINUOUS SCROLLING
+
+        const galleryTrack = document.getElementById("galleryTrack");
+
+        const originalGallery = galleryTrack.querySelector(".gallery-group");
+
+        const secondGallery = originalGallery.cloneNode(true);
+
+        secondGallery.setAttribute("aria-hidden", "true");
+
+        secondGallery.querySelectorAll("img").forEach(function(image) {
+            image.alt = "";
+        });
+
+        galleryTrack.appendChild(secondGallery);
+
+    </script>
+    <script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const defaultButton = document.getElementById("defaultTheme");
+    const darkButton = document.getElementById("darkTheme");
+
+    function changeTheme(theme) {
+
+        document.body.classList.toggle(
+            "dark-theme",
+            theme === "dark"
+        );
+
+        localStorage.setItem("sofia-theme", theme);
+
+        defaultButton.classList.toggle(
+            "active",
+            theme === "default"
+        );
+
+        darkButton.classList.toggle(
+            "active",
+            theme === "dark"
+        );
+    }
+
+    defaultButton.addEventListener("click", function () {
+        changeTheme("default");
+    });
+
+    darkButton.addEventListener("click", function () {
+        changeTheme("dark");
+    });
+
+    const savedTheme = localStorage.getItem("sofia-theme") || "default";
+
+    changeTheme(savedTheme);
+
+});
+
+
+</script>
+</body>
+</html>
+
