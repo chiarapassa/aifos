@@ -1,0 +1,188 @@
+
+---
+format:
+  revealjs:
+    theme: default
+    css: styles.css
+    menu: false
+    slide-number: true
+---
+
+
+## {.cover-slide}
+
+<div class="cover-layout">
+<div class="cover-title">
+<h1>SOFIA<br>CICOLANI</h1>
+<p>Personal Fashion Portfolio</p>
+<p class="cover-year">WEB COMMUNICATION · 2026</p>
+</div>
+<div class="cover-image">
+<img src="../images/Foto%2012%20.jpeg" alt="Fashion creation by Sofia Cicolani">
+</div>
+</div>
+
+
+## The Project
+
+<div class="columns">
+
+<div class="column" style="width: 46%;">
+
+<h3>About Sofia</h3>
+
+<p>Fashion Design graduate from NABA (2025), Sofia Cicolani is now developing her own fashion creations.</p>
+
+<p>This website showcases her original work, helps her reach a wider audience and offers a way to get in touch.</p>
+
+<p>It will grow alongside her future projects.</p>
+
+</div>
+
+<div class="column" style="width: 54%;">
+
+<img src="images_pre/homepage%20del%20sito.png" alt="Website homepage" style="width: 100%; max-height: 480px; object-fit: contain;">
+
+</div>
+
+</div>
+
+## Navigation
+
+<div class="columns">
+
+<div class="column" style="width: 42%; padding-right: 35px;">
+
+<h3 style="font-size: 0.85em;">A simple way to explore and connect</h3>
+
+<p style="font-size: 0.55em; line-height: 1.7;">The navigation menu provides direct access to Sofia's Instagram profile, email, portfolio and CV, making it easy to explore her work and get in touch.</p>
+
+</div>
+
+<div class="column" style="width: 58%;">
+
+<img src="images_pre/men%C3%B9%20di%20navigazione%20.png" alt="Website navigation menu" style="width: 100%; max-height: 480px; object-fit: contain;">
+
+</div>
+
+</div>
+
+
+## Selected Works
+
+<div class="columns">
+
+<div class="column" style="width: 42%; padding-right: 35px;">
+
+<h3 style="font-size: 0.85em;">A visual collection of her work</h3>
+
+<p style="font-size: 0.55em; line-height: 1.7;">
+The gallery showcases Sofia's fashion creations through a selection of images. The photographs move automatically, creating a dynamic overview of her projects.
+</p>
+
+</div>
+
+<div class="column" style="width: 58%;">
+
+<img src="images_pre/galleria%20dei%20lavori%20.png" alt="Sofia's work gallery" style="width: 100%; max-height: 480px; object-fit: contain;">
+
+</div>
+
+</div>
+
+## Image Lightbox
+
+<div class="columns">
+
+<div class="column" style="width: 42%; padding-right: 35px;">
+
+<h3 style="font-size: 0.85em;">A closer look at every detail</h3>
+
+<p style="font-size: 0.55em; line-height: 1.7;">
+By clicking on an image, visitors can open it in a larger view. The lightbox allows them to explore the photographs more closely, move between images and close the view whenever they want.
+</p>
+
+</div>
+
+<div class="column" style="width: 58%;">
+
+<img src="images_pre/lightbox.png" alt="Website image lightbox" style="width: 100%; max-height: 480px; object-fit: contain;">
+
+</div>
+
+</div>
+
+
+## Visual Identity & Dark Mode
+
+<div class="columns">
+
+<div class="column" style="width: 42%; padding-right: 35px;">
+
+<h3 style="font-size: 0.85em;">Two visual modes</h3>
+
+<p style="font-size: 0.55em; line-height: 1.7;">
+The website offers two visual themes: Default and Dark Mood. Visitors can switch between them, choosing an alternative viewing experience while preserving the website's visual identity.
+</p>
+
+</div>
+
+<div class="column" style="width: 58%;">
+
+<img src="images_pre/dark%20mood.png" alt="Website Dark Mood theme" style="width: 100%; max-height: 480px; object-fit: contain;">
+
+</div>
+
+</div>
+
+
+## Technologies & Development
+
+<div style="width: 75%; margin: 1.8em auto 0; text-align: center;">
+
+<h3 style="font-size: 1.05em; margin-bottom: 1em;">Built with HTML, CSS and JavaScript</h3>
+
+<p style="font-size: 0.58em; line-height: 1.8;">
+HTML defines the structure of the website, CSS controls its visual appearance, and JavaScript adds interactive features.
+</p>
+
+<p style="font-size: 0.58em; line-height: 1.8;">
+The project includes an automatically scrolling image gallery, an interactive lightbox and a theme selector with two visual modes.
+</p>
+
+</div>
+
+
+## Future Development & Lessons Learnt
+
+<div style="width: 75%; margin: 1.8em auto 0; text-align: center;">
+
+<h3 style="font-size: 1.05em; margin-bottom: 1em;">A project that can grow over time</h3>
+
+<p style="font-size: 0.58em; line-height: 1.8;">
+The website can evolve alongside Sofia's creative journey, with new collections, photographs and projects added over time.
+</p>
+
+<p style="font-size: 0.58em; line-height: 1.8;">
+Developing this project helped me understand how HTML, CSS and JavaScript work together to create a website, and how to build and improve interactive features.
+</p>
+
+</div>
+
+## AI Use & Credits
+
+<div style="width: 76%; margin: 1.8em auto 0; text-align: center;">
+
+<h3 style="font-size: 0.9em; margin-bottom: 0.7em;">AI Use</h3>
+
+<p style="font-size: 0.48em; line-height: 1.7;">
+ChatGPT (OpenAI) was used as a learning aid to understand technical errors, explore compatible solutions for my computer and operating system, and improve the code. The project concept, design and layout decisions are my own.
+</p>
+
+<h3 style="font-size: 0.9em; margin-top: 1.5em; margin-bottom: 0.7em;">Credits</h3>
+
+<p style="font-size: 0.48em; line-height: 1.7;">
+The photographs and documents (CV and portfolio) featured on the website were provided by Sofia Cicolani.
+</p>
+
+</div>
