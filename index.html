@@ -6,13 +6,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sofia Cicolani | Making Clothes</title>
+    <!-- Links the external CSS stylesheet. -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- HEADER -->
-
+    <!-- Main header with the website title and navigation menu. -->
     <header class="header">
 
         <h1>SOFIA CICOLANI</h1>
@@ -31,6 +32,7 @@
 
         </button>
 
+        <!-- Navigation menu with links to Sofia's work and contacts. -->
         <nav class="menu" id="menu" hidden>
 
             <a href="https://www.instagram.com/sofiacicolani/"
@@ -71,9 +73,9 @@
 
 
     <!-- INTRODUCTION -->
-
+    <!-- Main content of the website. -->
     <main>
-
+    <!-- Introduction with the description of Sofia's work. -->
         <section class="intro">
 
             <h2>Making Clothes</h2>
@@ -94,7 +96,7 @@
 
 
         <!-- AUTOMATIC IMAGE GALLERY -->
-
+        <!-- Gallery displaying Sofia's selected fashion projects. -->
         <section class="gallery">
 
             <div class="gallery-heading">
@@ -147,7 +149,7 @@
 
 
 <!-- FOOTER / THEME SELECTOR -->
-
+<!-- Footer with theme selection and copyright information. -->
 <footer class="site-footer">
 
     <p class="theme-label">THEME PREFERENCE</p>
@@ -185,6 +187,7 @@
     <!-- INTERACTIONS -->
 
     <!-- LIGHTBOX -->
+     <!-- Lightbox for viewing gallery images in an enlarged format. -->
     <div class="lightbox" id="lightbox" aria-hidden="true">
         <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">×</button>
 
@@ -194,198 +197,7 @@
 
         <button class="lightbox-arrow lightbox-next" id="lightboxNext" type="button" aria-label="Next image">›</button>
     </div>
-    <script>
-
-        // HAMBURGER MENU
-
-        const menuButton = document.getElementById("menuButton");
-        const menu = document.getElementById("menu");
-
-        menuButton.addEventListener("click", function() {
-
-            const isOpen = !menu.hidden;
-
-            menu.hidden = isOpen;
-
-            menuButton.setAttribute(
-                "aria-expanded",
-                String(!isOpen)
-            );
-
-        });
-
-        document.addEventListener("click", function(event) {
-
-            if (
-                !menu.contains(event.target) &&
-                !menuButton.contains(event.target)
-            ) {
-
-                menu.hidden = true;
-
-                menuButton.setAttribute(
-                    "aria-expanded",
-                    "false"
-                );
-
-            }
-
-        });
-
-        document.addEventListener("keydown", function(event) {
-
-            if (event.key === "Escape") {
-
-                menu.hidden = true;
-
-                menuButton.setAttribute(
-                    "aria-expanded",
-                    "false"
-                );
-
-            }
-
-        });
-
-
-// LIGHTBOX INTERACTIONS
-const lightbox = document.getElementById("lightbox");
-const lightboxImage = document.getElementById("lightboxImage");
-const lightboxClose = document.getElementById("lightboxClose");
-const lightboxPrev = document.getElementById("lightboxPrev");
-const lightboxNext = document.getElementById("lightboxNext");
-
-let currentImageIndex = 0;
-let galleryImages = [];
-
-function openLightbox(index) {
-    galleryImages = Array.from(
-        document.querySelectorAll(".gallery-group:first-child img")
-    );
-
-    currentImageIndex = index;
-    showLightboxImage();
-
-    lightbox.classList.add("active");
-    lightbox.setAttribute("aria-hidden", "false");
-    document.body.classList.add("lightbox-open");
-}
-
-function showLightboxImage() {
-    const image = galleryImages[currentImageIndex];
-    lightboxImage.src = image.src;
-    lightboxImage.alt = image.alt;
-}
-
-function closeLightbox() {
-    lightbox.classList.remove("active");
-    lightbox.setAttribute("aria-hidden", "true");
-    document.body.classList.remove("lightbox-open");
-}
-
-function showPreviousImage() {
-    currentImageIndex =
-        (currentImageIndex - 1 + galleryImages.length) % galleryImages.length;
-    showLightboxImage();
-}
-
-function showNextImage() {
-    currentImageIndex =
-        (currentImageIndex + 1) % galleryImages.length;
-    showLightboxImage();
-}
-
-document.getElementById("galleryTrack").addEventListener("click", function(event) {
-    const clickedImage = event.target.closest("img");
-    if (!clickedImage) return;
-
-    const originalImages = Array.from(
-        document.querySelectorAll(".gallery-group:first-child img")
-    );
-
-    const index = originalImages.findIndex(
-        image => image.src === clickedImage.src
-    );
-
-    if (index !== -1) openLightbox(index);
-});
-
-lightboxClose.addEventListener("click", closeLightbox);
-lightboxPrev.addEventListener("click", showPreviousImage);
-lightboxNext.addEventListener("click", showNextImage);
-
-lightbox.addEventListener("click", function(event) {
-    if (event.target === lightbox) closeLightbox();
-});
-
-document.addEventListener("keydown", function(event) {
-    if (!lightbox.classList.contains("active")) return;
-
-    if (event.key === "Escape") closeLightbox();
-    if (event.key === "ArrowLeft") showPreviousImage();
-    if (event.key === "ArrowRight") showNextImage();
-});
-
-        // DUPLICATE GALLERY FOR CONTINUOUS SCROLLING
-
-        const galleryTrack = document.getElementById("galleryTrack");
-
-        const originalGallery = galleryTrack.querySelector(".gallery-group");
-
-        const secondGallery = originalGallery.cloneNode(true);
-
-        secondGallery.setAttribute("aria-hidden", "true");
-
-        secondGallery.querySelectorAll("img").forEach(function(image) {
-            image.alt = "";
-        });
-
-        galleryTrack.appendChild(secondGallery);
-
-    </script>
-    <script>
-
-document.addEventListener("DOMContentLoaded", function () {
-
-    const defaultButton = document.getElementById("defaultTheme");
-    const darkButton = document.getElementById("darkTheme");
-
-    function changeTheme(theme) {
-
-        document.body.classList.toggle(
-            "dark-theme",
-            theme === "dark"
-        );
-
-        localStorage.setItem("sofia-theme", theme);
-
-        defaultButton.classList.toggle(
-            "active",
-            theme === "default"
-        );
-
-        darkButton.classList.toggle(
-            "active",
-            theme === "dark"
-        );
-    }
-
-    defaultButton.addEventListener("click", function () {
-        changeTheme("default");
-    });
-
-    darkButton.addEventListener("click", function () {
-        changeTheme("dark");
-    });
-
-    const savedTheme = localStorage.getItem("sofia-theme") || "default";
-
-    changeTheme(savedTheme);
-
-});
-
-
-</script>
+    <script src="script.js"></script>
 </body>
 </html>
 

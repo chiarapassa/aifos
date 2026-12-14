@@ -443,7 +443,7 @@ body.dark-theme .theme-button[aria-pressed="true"] {
 
 
 /* FOOTER MOBILE */
-
+/* Adapts the website layout to mobile screens. */
 @media (max-width: 768px) {
 
     .site-footer {
@@ -700,7 +700,7 @@ body.lightbox-open .gallery-track {
 
 
 /* FOOTER - MINIMAL LAYOUT */
-
+/* Adjusts the footer to its final minimal layout. */
 .site-footer {
     position: relative;
     padding: 28px 5%;
