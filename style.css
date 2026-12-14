@@ -751,3 +751,83 @@ body.lightbox-open .gallery-track {
         text-align: center;
     }
 }
+
+
+/* ABOUT PAGE */
+
+.about-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 8% 100px;
+}
+
+.about-intro {
+    max-width: 680px;
+    margin-bottom: 75px;
+}
+
+.about-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.about-intro h2 {
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.about-intro p,
+.about-section p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #666;
+}
+
+.about-section {
+    max-width: 680px;
+    margin-bottom: 55px;
+}
+
+.about-section h3 {
+    font-size: 17px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+.about-download {
+    margin-top: 70px;
+    padding-top: 25px;
+    border-top: 1px solid #ddd;
+}
+
+.about-download a {
+    color: inherit;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 5px;
+}
+
+.about-download a:hover {
+    opacity: 0.6;
+}
+
+/* ABOUT PAGE - MOBILE */
+
+@media (max-width: 768px) {
+    .about-page {
+        padding: 55px 7% 75px;
+    }
+
+    .about-intro h2 {
+        font-size: 32px;
+    }
+
+    .about-section {
+        margin-bottom: 40px;
+    }
+}
